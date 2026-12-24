@@ -4,13 +4,26 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="robots" content="noindex" />
-    <meta name="theme-color" content="#2f5d4a" />
+    <meta name="theme-color" content="#24483a" />
     <title>Лук и лук</title>
-    <link rel="icon" href="data:," />
-    <script type="module" crossorigin src="./assets/index-69LXTOsN.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DMBaaK4w.css">
+    <meta name="description" content="Пасьянс из слов. Разложите карты по темам" />
+    <meta property="og:title" content="Лук и лук" />
+    <meta property="og:description" content="Пасьянс из слов. Разложите карты по темам" />
+    <meta property="og:image" content="https://vovanostm.github.io/luk-i-luk/preview.jpg" />
+    <link rel="icon" href="./icon.png" />
+    <link rel="prefetch" as="image" href="./pictures/picture-won.webp" />
+    <link rel="prefetch" as="image" href="./pictures/picture-lost.webp" />
+    <script type="module" crossorigin src="./assets/index-DQZsyHvt.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-_opzmInK.css">
   </head>
   <body>
     <div id="app"></div>
+    <script>
+      // The game needs Chrome 110. Old scripts can still show this text.
+      if (!('with' in Array.prototype)) {
+        document.getElementById('app').textContent =
+          'Браузер слишком старый для этой игры. Обновите Chrome в Google Play и откройте ссылку снова.';
+      }
+    </script>
   </body>
 </html>
